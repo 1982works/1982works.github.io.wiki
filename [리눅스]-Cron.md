@@ -1,4 +1,4 @@
-## 크론 등록
+## 등록
     Login to your server with SSH
     Type crontab -l to display list of cron jobs,
     Type crontab -e to edit your crontab,
