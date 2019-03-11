@@ -41,7 +41,7 @@
 
 ### 특정 테이블 인덱스 컬럼 조회
     SELECT * 
-      FROM ALL_IND_INDEXES 
+      FROM ALL_IND_COLUMNS 
      WHERE TABLE_NAME='테이블 이름';
 
 ### 특정 테이블 인덱스이름과 인덱스 컬럼 동시 조회
