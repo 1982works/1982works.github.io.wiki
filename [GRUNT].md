@@ -9,14 +9,14 @@
     https://www.npmjs.com/package/grunt-hazy
 
 ## Gulpfile
-
+`
 /**
-` * 플러그인 변수 선언`
- `*/`
-`var gulp      = require('gulp'),`
-    `uglify    = require('gulp-uglify'),    `
-    `concat    = require('gulp-concat'),`
-    `sass      = require('`gulp-sass'),
+ * 플러그인 변수 선언
+ */
+var gulp      = require('gulp'),
+    uglify    = require('gulp-uglify'),    
+    concat    = require('gulp-concat'),
+    sass      = require('gulp-sass'),
     minificss = require('gulp-minify-css'),
     connect   = require('gulp-connect'),
     imagemin  = require('gulp-imagemin'),
@@ -153,5 +153,5 @@ gulp.task
        ,'gulp_watch'
     ]
 );
-
+`
     
