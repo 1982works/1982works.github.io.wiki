@@ -1,3 +1,0 @@
-## MODELING
-
-### BIZAGI
