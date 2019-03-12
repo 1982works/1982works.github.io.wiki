@@ -1,4 +1,4 @@
-## INSTALL
+``## INSTALL
     npm install --save-dev 
     gulp gulp-uglify gulp-concat gulp-sass 
     gulp-minify-css gulp-connect gulp-imagemin 
@@ -11,12 +11,12 @@
 ## Gulpfile
 
 /**
- * 플러그인 변수 선언
- */
-var gulp      = require('gulp'),
-    uglify    = require('gulp-uglify'),    
-    concat    = require('gulp-concat'),
-    sass      = require('gulp-sass'),
+` * 플러그인 변수 선언`
+ `*/`
+`var gulp      = require('gulp'),`
+    `uglify    = require('gulp-uglify'),    `
+    `concat    = require('gulp-concat'),`
+    `sass      = require('`gulp-sass'),
     minificss = require('gulp-minify-css'),
     connect   = require('gulp-connect'),
     imagemin  = require('gulp-imagemin'),
